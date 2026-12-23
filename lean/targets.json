@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "f54e633cc7d1bea8a11940d6cde16a07d55311b6c58961f2cde2a66431e0fd1c",
-      "source": {
-        "revision": "51eefbcba1471451b04ef35f68a81b0d303b9ce3",
-        "path": "README.md",
-        "sha256": "81d61037e613cf846fea82a1764208df98189183026d817a86fbbfd636ca0da7",
-        "authors": [
-          "Francesco Carli",
-          "Dario Melegari",
-          "Paolo Solinas"
-        ],
-        "locator": "Page 3, Section III.A, Definition III.1 and the normalization paragraph after Equation 8",
-        "prior_credit": "Carli, Melegari and Solinas state the definition and normalization consequence, recalling the two-time predictability definition from Mal, Banik and Choudhary. Codex independently proves the elementary normalized finite version, also covering the three-time specialization."
-      },
       "reading": {
         "en": {
           "statement": "For every normalized finite nonnegative probability distribution, all outcome probabilities are zero or one exactly when a single outcome has probability one and all other outcomes have probability zero. This applies in particular to each fixed binary two-time measurement protocol.",
@@ -37,7 +23,45 @@
           "title": "完全可预测性等价于唯一确定结果",
           "value": "将原文的有限概率表与一致性假设精确形式化，并独立核验证明。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Outcomes of zero probability are permitted. A normalized distribution on an empty domain cannot satisfy the hypotheses.",
+        "correspondence": {
+          "conclusion": "For every normalized finite nonnegative probability distribution, all outcome probabilities are zero or one exactly when a single outcome has probability one and all other outcomes have probability zero. This applies in particular to each fixed binary two-time measurement protocol.",
+          "correspondence": "An outcome pair is an element of the product of two binary types. The pointwise zero or one disjunction is precisely the predictability definition. Normalization excludes the all-zero distribution and prevents two distinct entries from both being one. The same argument works for any finite outcome set.",
+          "definitions": "The finite outcome type is arbitrary, with decidable equality. The probability mass is nonnegative and its total sum is one. For a two-time protocol take the outcome type to be the product of two binary types.",
+          "hypotheses": "The finite outcome type is arbitrary, with decidable equality. The probability mass is nonnegative and its total sum is one. For a two-time protocol take the outcome type to be the product of two binary types.",
+          "reviewer": "site-review-A8zjimZnvM8PeTcK4boHNjG8mhMwZuDJvHvXfB9U-No",
+          "scope": "Page 3, Section III.A, Definition III.1 and the normalization paragraph after Equation 8",
+          "source_statement": "For every normalized finite nonnegative probability distribution, all outcome probabilities are zero or one exactly when a single outcome has probability one and all other outcomes have probability zero. This applies in particular to each fixed binary two-time measurement protocol."
+        },
+        "dependencies": "Finite sums of real nonnegative probabilities, elementary algebra, and binary outcomes in Mathlib.",
+        "domains": "The finite outcome type is arbitrary, with decidable equality. The probability mass is nonnegative and its total sum is one. For a two-time protocol take the outcome type to be the product of two binary types.",
+        "evidence": {
+          "audit_sha256": "32af26e8d9799518d18d46eeb81f8c6060fd6dea5269579b60ea6f30f34a147b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7b2d410721bf52ad27a8c2131538d953d600a09c4c885a08d7f9ab4e5d25988c"
+        },
+        "nonvacuity": "A probability mass concentrated on a chosen outcome is a valid example.",
+        "preparer": "site-publication-51eefbcba1471451b04ef35f68a81b0d303b9ce3",
+        "reviewer": "site-review-A8zjimZnvM8PeTcK4boHNjG8mhMwZuDJvHvXfB9U-No",
+        "source_sha256": "81d61037e613cf846fea82a1764208df98189183026d817a86fbbfd636ca0da7",
+        "target_digest": "f54e633cc7d1bea8a11940d6cde16a07d55311b6c58961f2cde2a66431e0fd1c"
+      },
+      "source": {
+        "authors": [
+          "Francesco Carli",
+          "Dario Melegari",
+          "Paolo Solinas"
+        ],
+        "locator": "Page 3, Section III.A, Definition III.1 and the normalization paragraph after Equation 8",
+        "path": "README.md",
+        "prior_credit": "Carli, Melegari and Solinas state the definition and normalization consequence, recalling the two-time predictability definition from Mal, Banik and Choudhary. Codex independently proves the elementary normalized finite version, also covering the three-time specialization.",
+        "revision": "51eefbcba1471451b04ef35f68a81b0d303b9ce3",
+        "sha256": "81d61037e613cf846fea82a1764208df98189183026d817a86fbbfd636ca0da7"
+      },
+      "state": "ready",
+      "target_digest": "f54e633cc7d1bea8a11940d6cde16a07d55311b6c58961f2cde2a66431e0fd1c"
     }
   }
 }
