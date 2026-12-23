@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "An empty outcome type cannot have total one, so validity excludes it. For a one-element type both sides hold with the unique mass one. Outcomes of mass zero are allowed on both sides.",
+      "clause": "perfectPredictabilityUniqueOutcome",
+      "conclusion": "An equivalence between pointwise zero-or-one values and the existence of an outcome of mass one whose distinct competitors all have mass zero, which is the sentence that exactly one outcome pair occurs with probability one.",
+      "definitions": "Validity means every value is nonnegative and the total over the finite type is one. Perfect predictability means every value is zero or one, which is Equation 8 read on one table.",
+      "dependencies": "Only Mathlib finite sums over Fintype, real order and decidable equality are used. The file elaborates with Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679 without messages.",
+      "hypotheses": "The only hypothesis is validity of the table, which Section II A on page 2 supplies for every joint distribution of a measurement protocol. No further assumption is made.",
+      "nonvacuity": "The point mass at the outcome pair plus, plus is valid and satisfies both sides. The uniform table with mass one quarter on each pair is valid and fails both sides.",
+      "quantifiers": "Universal over every finite outcome type with decidable equality and every real-valued mass on it. Fixing one pair of settings fixes one table, so this matches the paper's quantification over all outcome pairs and all settings.",
+      "scope_and_credit": "The clause covers the normalization sentence and extends it to any finite outcome set. The statement is credited to Carli, Melegari and Solinas, and the predictability definition to Mal, Banik and Choudhary in the prior credit.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7b2d410721bf52ad27a8c2131538d953d600a09c4c885a08d7f9ab4e5d25988c",
+  "repository": "lean4human/L4H-20261223-070738-3908-PerfectPredictabilityUniqueOutcome",
+  "reviewer_operation": "site-review-A8zjimZnvM8PeTcK4boHNjG8mhMwZuDJvHvXfB9U-No",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The source passage consists of Definition III.1 and the single sentence after Equation 8 saying that normalization makes exactly one outcome pair certain for each pair of settings. The clause states this equivalence for every finite outcome type, which contains the four outcome pairs of each setting pair, and includes the converse direction, so the whole passage is covered.",
+  "source_digest": "81d61037e613cf846fea82a1764208df98189183026d817a86fbbfd636ca0da7",
+  "target_id": "proposition"
+}
