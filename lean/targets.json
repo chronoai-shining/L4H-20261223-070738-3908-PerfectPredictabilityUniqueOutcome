@@ -9,5 +9,35 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-070738-3908-PerfectPredictabilityUniqueOutcome",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "f54e633cc7d1bea8a11940d6cde16a07d55311b6c58961f2cde2a66431e0fd1c",
+      "source": {
+        "revision": "51eefbcba1471451b04ef35f68a81b0d303b9ce3",
+        "path": "README.md",
+        "sha256": "81d61037e613cf846fea82a1764208df98189183026d817a86fbbfd636ca0da7",
+        "authors": [
+          "Francesco Carli",
+          "Dario Melegari",
+          "Paolo Solinas"
+        ],
+        "locator": "Page 3, Section III.A, Definition III.1 and the normalization paragraph after Equation 8",
+        "prior_credit": "Carli, Melegari and Solinas state the definition and normalization consequence, recalling the two-time predictability definition from Mal, Banik and Choudhary. Codex independently proves the elementary normalized finite version, also covering the three-time specialization."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every normalized finite nonnegative probability distribution, all outcome probabilities are zero or one exactly when a single outcome has probability one and all other outcomes have probability zero. This applies in particular to each fixed binary two-time measurement protocol.",
+          "title": "Perfect predictability is equivalent to a unique certain outcome",
+          "value": "The paper explains the normalization consequence of perfect predictability. The finite formulation verifies existence and uniqueness of the certain outcome for either of the binary protocols."
+        },
+        "zh": {
+          "statement": "对任意有限非负归一概率分布，所有结果的概率均为零或一，当且仅当一个结果的概率为一且其余结果的概率为零。特别适用于任意固定二元双时刻测量协议。",
+          "title": "完全可预测性等价于唯一确定结果",
+          "value": "将原文的有限概率表与一致性假设精确形式化，并独立核验证明。"
+        }
+      }
+    }
+  }
 }
